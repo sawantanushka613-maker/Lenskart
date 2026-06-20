@@ -1,0 +1,17 @@
+.category-row{
+
+    width: 320px;
+    height: 320px;
+
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+.a{
+    width: 320px;
+    height: 320px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="lenskart.css">
+</head>
+<body>
+    
+  <nav class="navbar navbar-expand-lg bg-body-secondary">
+  <div class="container-fluid">
+    <img src="data:image/png;base64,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" alt="">
+    <a class="navbar-brand" href="#"><h1>LENSKART</h1></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="eye.html"><h5>Eyeglasses</h5></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="sun.html"><h5>Sunglasses</h5></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="brand.html"><h5>Brands</h5></a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="img">
+    <img src="https://static5.lenskart.com/media/uploads/desktop-hustlr-z-20may26.png" alt="">
+</div>
+
+<br>
+
+<div class="category">
+    <h3>Top Categories</h3>
+</div>
+
+<div class="category-row">
+    <div class="card"><img src="https://static5.lenskart.com/media/uploads/kids-grid-080126.png" alt=""></div>
+    <div class="card"><img src="https://static5.lenskart.com/media/uploads/cl-grid-080126.png" alt=""></div>
+    <div class="card"><img src="https://static5.lenskart.com/media/uploads/sale-grid-080126.png" alt=""></div>
+    <div class="card"><img src="https://static5.lenskart.com/media/uploads/special-grid-080126.png" alt=""></div>
+    <div class="card"><img src="https://static5.lenskart.com/media/uploads/sun-grid-080126.png" alt=""></div>
+</div>
+
+<br><br>
+
+<div>
+    <img src="https://static5.lenskart.com/media/uploads/desktop-flr-banner-1612.png" alt="">
+</div>
+
+<br><br>
+
+<div>
+    <h3>Get the perfect shape - Sunglasses</h3>
+</div>
+
+<div class="r">
+    <img src="https://static5.lenskart.com/media/uploads/Round-IN-desktop-060126.png" alt="">
+    <img src="https://static5.lenskart.com/media/uploads/Rectangle-IN-desktop-060126.png" alt="">
+    <img src="https://static5.lenskart.com/media/uploads/cat-eye-IN-desktop-060126.png" alt="">
+    <img src="https://static5.lenskart.com/media/uploads/Aviator-IN-desktop-060126.png" alt="">
+    <img src="https://static5.lenskart.com/media/uploads/Clubmaster-IN-desktop-060126.png" alt="">
+    <img src="https://static5.lenskart.com/media/uploads/Geometric-IN-desktop-060126.png" alt="">
+</div>
+
+<br><br>
+
+<div>
+    <img src="https://static5.lenskart.com/media/uploads/do-more-be-more-070126.png" alt="">
+</div>
+
+</body>
+</html>

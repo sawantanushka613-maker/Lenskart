@@ -1,0 +1,37 @@
+body{
+    box-sizing: border-box;
+}
+nav img{
+    height: 50px;
+    width: 50px;
+}
+img{
+    width: 1550px;
+    height: 400px;
+}
+.card{
+    text-align: center;
+
+}
+.card img{
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+
+}
+.category-row{
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+.r img{
+    height: 200px;
+    width: 200px;
+
+}
+
+.r {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
